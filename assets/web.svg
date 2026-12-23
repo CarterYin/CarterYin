@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="40" viewBox="0 0 114 40" role="img" aria-label="网站源码">
+  <style>
+    rect { fill: #f6f8fc; stroke: #dce2ea; }
+    text { fill: #242a34; font: 500 13px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #151b25; stroke: #303947; }
+      text { fill: #ebeff5; }
+    }
+  </style>
+  <rect x="1" y="1" width="112" height="38" rx="9"/>
+  <g transform="translate(13 7) scale(.46)" stroke="#c35e15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path fill="#ffbd70" d="M5 15 12 9q1-1 4-1l37 5q2 .5 2 4v24l-7 6Z"/>
+              <path fill="#fff2da" d="M5 18q0-4 4-3l36 5q3 .5 3 4v21q0 4-4 3L8 43q-3-.5-3-4Z"/>
+              <path d="m48 22 6-6M5 23l43 6m-37-9h.1m4 .5h.1m4 .5h.1"/>
+              <path fill="none" d="m20 30-5 3.5 5 5m12-7 5 5-5 3.5m-8 0 4-10"/>
+            </g>
+  <text x="48" y="25">网站源码</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="40" viewBox="0 0 114 40" role="img" aria-label="双系统笔记">
+  <style>
+    rect { fill: #f6f8fc; stroke: #dce2ea; }
+    text { fill: #242a34; font: 500 13px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #151b25; stroke: #303947; }
+      text { fill: #ebeff5; }
+    }
+  </style>
+  <rect x="1" y="1" width="112" height="38" rx="9"/>
+  <g transform="translate(8 7) scale(.46)" stroke="#007d6f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path fill="#7fdbc9" d="M19 11q0-3 3-2l31 5q2 .3 2 3v21q0 3-3 2l-31-5q-2-.2-2-3Z"/>
+              <path d="m19 17 36 6"/>
+              <path fill="#dafaf1" d="M5 26q0-3 3-4l31-6q3-.5 3 2v23q0 2-3 3L8 50q-3 .5-3-2Z"/>
+              <path d="M5 31l37-7m-31 2h.01m4-.7h.01"/>
+              <path fill="#7fdbc9" d="m11 36 9-2v8l-9 2Zm14-3 10-2v8l-10 2Z"/>
+            </g>
+  <text x="40" y="25">双系统笔记</text>
+</svg>

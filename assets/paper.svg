@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="40" viewBox="0 0 114 40" role="img" aria-label="排版模板">
+  <style>
+    rect { fill: #f6f8fc; stroke: #dce2ea; }
+    text { fill: #242a34; font: 500 13px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #151b25; stroke: #303947; }
+      text { fill: #ebeff5; }
+    }
+  </style>
+  <rect x="1" y="1" width="112" height="38" rx="9"/>
+  <g transform="translate(13 7) scale(.46)" stroke="#2e50ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path fill="#2e50ee" d="m3 35 25-13 28 13-25 14Z"/>
+              <path fill="#94aaff" d="m3 27 25-13 28 13-25 14Z"/>
+              <path fill="#e3eaff" d="M3 19 28 6l28 13-25 14Z"/>
+              <path d="m18 18 13-6m-9 9 15-7m-10 9 8-4"/>
+            </g>
+  <text x="48" y="25">排版模板</text>
+</svg>
