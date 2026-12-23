@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="38" viewBox="0 0 183 38" role="img" aria-label="bioinformatics-kb">
+  <style>
+    rect { fill:#f6f8fc; stroke:#dce2ea }
+    text { fill:#242a34; font:13px monospace }
+    @media (prefers-color-scheme:dark) {
+      rect { fill:#151b25; stroke:#303947 }
+      text { fill:#ebeff5 }
+    }
+  </style>
+  <rect x="1" y="1" width="181" height="36" rx="9"/>
+  <path d="M10 13h6l3 3h9l-2 10H10Z" fill="#b3c3ff" stroke="#4166ff" stroke-width="1.4" stroke-linejoin="round"/>
+  <text x="35" y="24">bioinformatics-kb</text>
+</svg>
