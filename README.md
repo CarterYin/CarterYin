@@ -1,4 +1,5 @@
 - 👋 Hi, I’m @CarterYin
+- 🌐 **[个人主页 · Portfolio](https://carteryin.github.io/)**
 - 🌱 I’m currently major in AI
 - 📫 How to reach me :yinchao050313@gmail.com
 <!---
