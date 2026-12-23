@@ -18,6 +18,7 @@
 </p>
 
 <!-- public-projects:start -->
+<!-- Verified public repositories: 5 | 2026-12 UTC -->
 <p align="center">
   <a href="https://github.com/CarterYin/latex_typst_quarkdown" title="latex_typst_quarkdown"><img src="./assets/paper.svg" alt="排版模板 · latex_typst_quarkdown" width="108" height="38"></a>
   <a href="https://github.com/CarterYin/scripts" title="scripts"><img src="./assets/terminal.svg" alt="配置脚本 · scripts" width="108" height="38"></a>
